@@ -77,7 +77,7 @@ Our entry for INCEPTION VOL. 2 2026 is a **School Profile Website**: a web platf
 
 <br>
 
-<a href="https://badutzy.vercel.app">
+<a href="https://rizkymp.my.id">
   <img src="Foto/Team/rizky.jpg" height="100" alt="Rizky Maulana Putra">
 </a>
 
